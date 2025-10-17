@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Bhuvanesh | Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2e0ad6a6a.js" crossorigin="anonymous"></script>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#0a0a0a;
+      color:#f5f5f5;
+      overflow-x:hidden;
+    }
+
+    /* ===== HEADER ===== */
+   nav {
+  position: sticky;
+  top: 0;
+  background: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 1px solid rgba(212,175,55,0.25);
+  z-index: 1000;
+  flex-wrap: wrap;
+}
+
+nav .logo h1 {
+  font-size: 1.5em;
+  background: linear-gradient(90deg, #ffcc00, #d4af37);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+nav .logo p {
+  font-size: 0.85em;
+  color: #bbb;
+  margin-top: 3px;
+}
+
+nav .nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+nav .nav-links a {
+  text-decoration: none;
+  color: #ffcc00;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav .nav-links a:hover {
+  color: #fff;
+  text-shadow: 0 0 8px #d4af37;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .nav-links {
+    margin-top: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+
+    /* ===== SECTIONS ===== */
+  section {
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 40px 30px;
+  background: #111;
+  border-radius: 20px;
+  border: 1px solid rgba(212,175,55,0.15);
+  box-shadow: 0 0 20px rgba(212,175,55,0.1);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+  scroll-margin-top: 80px; /* <-- added */
+}
+
+    section.visible{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    h2{
+      color:#ffcc00;
+      margin-bottom:15px;
+      border-left:4px solid #d4af37;
+      padding-left:10px;
+      font-weight:600;
+      letter-spacing:0.5px;
+    }
+
+    p,li{line-height:1.6;color:#ddd;}
+
+    /* ===== SKILLS ===== */
+    .skills span{
+      display:inline-block;
+      background:rgba(212,175,55,0.15);
+      color:#ffcc00;
+      padding:8px 14px;
+      border-radius:20px;
+      margin:5px;
+      font-size:14px;
+      border:1px solid rgba(212,175,55,0.3);
+      transition:0.3s;
+    }
+    .skills span:hover{
+      background:#d4af37;
+      color:#000;
+      box-shadow:0 0 10px #d4af37;
+    }
+
+    /* ===== EXPERIENCE ===== */
+    .experience-card{
+      border-left:3px solid #d4af37;
+      padding:15px 20px;
+      margin:20px 0;
+      background:rgba(255,255,255,0.02);
+      border-radius:10px;
+      transition:0.4s;
+    }
+    .experience-card:hover{
+      background:rgba(212,175,55,0.08);
+      transform:translateX(8px);
+    }
+    .experience-card h3{color:#ffcc00;margin-bottom:5px;}
+
+    /* ===== CONTACT ===== */
+    .contact{
+      text-align:center;
+      background:#111;
+      border-top:2px solid #d4af37;
+      padding:40px 20px;
+      border-radius:15px;
+      box-shadow:0 0 15px rgba(212,175,55,0.15);
+    }
+    .contact a{
+      color:#ffcc00;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+    .contact a:hover{
+      color:#fff;
+      text-shadow:0 0 8px #d4af37;
+    }
+
+    /* ===== FOOTER ===== */
+    footer{
+      text-align:center;
+      padding:25px;
+      color:#888;
+      font-size:14px;
+      border-top:1px solid rgba(212,175,55,0.1);
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+    @keyframes slideDown{from{transform:translateY(-40px);opacity:0;}to{transform:translateY(0);opacity:1;}}
+  </style>
+</head>
+<body>
+  
+
+  <nav>
+  <div class="logo">
+    <h1>SAI BHUVANESH B</h1>
+    <p>Sales & Marketing Professional | Chennai</p>
+  </div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I’m a passionate <b>Sales and Marketing Professional</b> with experience in real estate, logistics, and automotive sales. I specialize in developing innovative marketing strategies, strengthening client relationships, and boosting sales performance through effective communication and data-driven approaches.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>English Typing</span>
+      <span>Tamil Typing</span>
+      <span>Data Entry</span>
+      <span>Inventory Management</span>
+      <span>Customer Relations</span>
+      <span>Market Analysis</span>
+      <span>Digital Promotions</span>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience-card">
+      <h3>Madras City Properties — Sales & Marketing</h3>
+      <p><i>July 2024 – Present</i></p>
+      <ul>
+        <li>Promotes and manages listings of apartments, villas, and plots.</li>
+        <li>Engages with clients to deliver customized property solutions.</li>
+      </ul>
+    </div>
+    <div class="experience-card">
+      <h3>SANCO CFS — Field Supervisor (Heavy Vehicles)</h3>
+      <p><i>Sept 2023 – June 2024</i></p>
+      <ul>
+        <li>Supervised logistics for large-scale transportation projects.</li>
+        <li>Monitored and reported performance to ensure efficiency.</li>
+      </ul>
+    </div>
+    <div class="experience-card">
+      <h3>Elite Yamaha, Avadi — Sales Executive</h3>
+      <p><i>July 2021 – Sept 2023</i></p>
+      <ul>
+        <li>Achieved consistent sales growth by maintaining strong client relations.</li>
+        <li>Implemented promotional activities to boost showroom footfall.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><b>MBA</b> – Financial Accounting, University of Madras (Dec 2023)</p>
+    <p><b>BBA</b> – Financial Accounting, K.C.S Kasi Nadar College (Apr 2021)</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p><i class="fas fa-phone"></i> 8072136168</p>
+    <p><i class="fas fa-envelope"></i> <a href="mailto:saibhuvi078@gmail.com">saibhuvi078@gmail.com</a></p>
+    <p><i class="fas fa-map-marker-alt"></i> Chennai, India</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Sai Bhuvanesh B | Designed with ✨ by ChatGPT</p>
+  </footer>
+
+  <script>
+    // Smooth reveal on scroll
+    const sections=document.querySelectorAll("section");
+    const revealOnScroll=()=> {
+      sections.forEach(sec=>{
+        const rect=sec.getBoundingClientRect();
+        if(rect.top<window.innerHeight-100){sec.classList.add("visible");}
+      });
+    };
+    window.addEventListener("scroll",revealOnScroll);
+    revealOnScroll();
+  </script>
+</body>
+</html>
